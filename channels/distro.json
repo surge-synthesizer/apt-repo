@@ -32,6 +32,13 @@
       "name": "surge-xt",
       "versions": [
         {
+          "version": "1.4.0~nightly.20261122.5697.61e2b74a5",
+          "debs": [
+            "content/surge-xt_1.4.0.nightly.20261122.5697.61e2b74a5_amd64.deb",
+            "content/surge-xt_1.4.0.nightly.20261122.5697.61e2b74a5_arm64.deb"
+          ]
+        },
+        {
           "version": "1.4.0~nightly.20261117.5695.78f07b152",
           "debs": [
             "content/surge-xt_1.4.0.nightly.20261117.5695.78f07b152_arm64.deb",
@@ -43,6 +50,13 @@
     {
       "name": "shortcircuit-xt",
       "versions": [
+        {
+          "version": "0.9.327~nightly.20261122.1874.219d9c66",
+          "debs": [
+            "content/shortcircuit-xt_0.9.327.nightly.20261122.1874.219d9c66_amd64.deb",
+            "content/shortcircuit-xt_0.9.327.nightly.20261122.1874.219d9c66_arm64.deb"
+          ]
+        },
         {
           "version": "0.9.322~nightly.20261117.1869.38b7d472",
           "debs": [
@@ -56,6 +70,13 @@
       "name": "spectrumworx",
       "versions": [
         {
+          "version": "3.0.0~nightly.20261122.515.bd57c7a1",
+          "debs": [
+            "content/spectrumworx_3.0.0.nightly.20261122.515.bd57c7a1_amd64.deb",
+            "content/spectrumworx_3.0.0.nightly.20261122.515.bd57c7a1_arm64.deb"
+          ]
+        },
+        {
           "version": "3.0.0~nightly.20261117.512.f3966af9",
           "debs": [
             "content/spectrumworx_3.0.0.nightly.20261117.512.f3966af9_amd64.deb",
@@ -67,6 +88,13 @@
     {
       "name": "ob-xf",
       "versions": [
+        {
+          "version": "1.1.0~nightly.20261122.710.d5719be",
+          "debs": [
+            "content/ob-xf_1.1.0.nightly.20261122.710.d5719be_amd64.deb",
+            "content/ob-xf_1.1.0.nightly.20261122.710.d5719be_arm64.deb"
+          ]
+        },
         {
           "version": "1.1.0~nightly.20261117.709.e03452f",
           "debs": [
