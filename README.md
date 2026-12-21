@@ -4,7 +4,7 @@ A signed apt repository for Surge Synth Team plugins, for Debian (trixie or
 newer) and sndstation, on arm64 and amd64. The files live as assets on this
 repo's GitHub releases; each release is one channel.
 
-Today it carries the linux nightlies of
+It carries the linux releases and nightlies of
 
 | package           | project                                              |
 |-------------------|------------------------------------------------------|
@@ -56,6 +56,10 @@ For now the debs are the ones each project publishes to its own `Nightly`
 GitHub release. Those get replaced every night, so this repo copies them, keeps
 them locally and re-publishes them here by hand.
 
+Numbered releases are added by hand for now too, but by URL: a project's
+release assets do not change, so the config records the URL and nothing is
+cached locally (`add-debs --keep-url`).
+
 That is a stopgap. The plan is to move to GitHub Actions publishing numbered
 releases: each project's CI hands its release debs to a workflow here, which
 adds them to the channel config, rebuilds the signed index and updates the
@@ -74,7 +78,12 @@ scripts/verify channels/distro.json --remote    # check the published release
 ```
 
 `add-nightlies` keeps the newest three versions of each package (`--keep N`
-to change that). `scripts/add-debs` adds individual debs by path or URL.
+to change that). `scripts/add-debs` adds individual debs by path or URL; for a
+numbered release pass its two linux deb URLs:
+
+```sh
+scripts/add-debs channels/distro.json <amd64 deb url> <arm64 deb url> --keep-url --keep 3
+```
 `update-release --dry-run` prints what it would upload and delete.
 
 `private_key.asc` is not in the repo; CI will read it from the

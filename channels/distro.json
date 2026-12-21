@@ -32,6 +32,13 @@
       "name": "surge-xt",
       "versions": [
         {
+          "version": "1.4.0",
+          "debs": [
+            "https://github.com/surge-synthesizer/surge/releases/download/v1.4.0/surge-xt-linux-x64-1.4.0.deb",
+            "https://github.com/surge-synthesizer/surge/releases/download/v1.4.0/surge-xt-linux-aarch64-1.4.0.deb"
+          ]
+        },
+        {
           "version": "1.4.0~nightly.20261122.5697.61e2b74a5",
           "debs": [
             "content/surge-xt_1.4.0.nightly.20261122.5697.61e2b74a5_amd64.deb",
@@ -70,6 +77,13 @@
       "name": "spectrumworx",
       "versions": [
         {
+          "version": "3.0.0",
+          "debs": [
+            "https://github.com/surge-synthesizer/SpectrumWorx/releases/download/v3.0.0/spectrumworx-Linux-3.0.0.deb",
+            "https://github.com/surge-synthesizer/SpectrumWorx/releases/download/v3.0.0/spectrumworx-Linux-aarch64-3.0.0.deb"
+          ]
+        },
+        {
           "version": "3.0.0~nightly.20261122.515.bd57c7a1",
           "debs": [
             "content/spectrumworx_3.0.0.nightly.20261122.515.bd57c7a1_amd64.deb",
@@ -88,6 +102,13 @@
     {
       "name": "ob-xf",
       "versions": [
+        {
+          "version": "1.1.0",
+          "debs": [
+            "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.1.0/ob-xf-Linux-v1.1.0.deb",
+            "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.1.0/ob-xf-Linux-aarch64-v1.1.0.deb"
+          ]
+        },
         {
           "version": "1.1.0~nightly.20261122.710.d5719be",
           "debs": [
