@@ -103,6 +103,13 @@
       "name": "ob-xf",
       "versions": [
         {
+          "version": "1.1.1",
+          "debs": [
+            "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.1.1/ob-xf-Linux-v1.1.1.deb",
+            "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.1.1/ob-xf-Linux-aarch64-v1.1.1.deb"
+          ]
+        },
+        {
           "version": "1.1.0",
           "debs": [
             "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.1.0/ob-xf-Linux-v1.1.0.deb",
