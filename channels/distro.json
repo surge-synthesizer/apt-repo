@@ -122,13 +122,6 @@
             "content/ob-xf_1.1.0.nightly.20261122.710.d5719be_amd64.deb",
             "content/ob-xf_1.1.0.nightly.20261122.710.d5719be_arm64.deb"
           ]
-        },
-        {
-          "version": "1.1.0~nightly.20261117.709.e03452f",
-          "debs": [
-            "content/ob-xf_1.1.0.nightly.20261117.709.e03452f_amd64.deb",
-            "content/ob-xf_1.1.0.nightly.20261117.709.e03452f_arm64.deb"
-          ]
         }
       ]
     }
